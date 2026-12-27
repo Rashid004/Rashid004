@@ -115,10 +115,6 @@ A chat API with JWT auth, group chats and rate limiting. Real-time messaging is 
 
 <br/><br/>
 
-<img src="https://raw.githubusercontent.com/Rashid004/Rashid004/output/snake.svg" alt="Snake eating my contribution graph" />
-
-<br/><br/>
-
 **Want to talk about a project? [Send me an email](mailto:rashidansari3868038@gmail.com) or [message me on LinkedIn](https://www.linkedin.com/in/ansarirashid089).**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" alt="" />
